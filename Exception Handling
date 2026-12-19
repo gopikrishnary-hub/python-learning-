@@ -1,0 +1,20 @@
+# Python Exception Handling
+
+## Topics Covered
+- Errors and exceptions
+- try and except
+- Multiple exceptions
+- else and finally
+- Built-in exceptions
+- raise keyword
+- Custom exceptions
+- Exception chaining
+
+## Practical Application
+RAG Document Validator
+
+## Skills Learned
+- Error handling
+- Custom exception classes
+- Debugging
+- Application reliability
